@@ -1,0 +1,4 @@
+git add default.nix flake.nix
+nix flake lock
+nix flake check
+nix build .#default

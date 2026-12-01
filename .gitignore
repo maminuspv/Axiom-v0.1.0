@@ -1,0 +1,37 @@
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Compiled C artifacts & Nix build symlinks
+generate_seccomp
+*.o
+result
+result-*
+
+# Live episodic ledgers, vault snapshots & node identity secrets
+episodes.jsonl
+*.jsonl
+snapshots/
+bridge_inbox/
+axiom_demo_vault/
+identity.json
+*.key
+*.secret
+
+# UNIX domain sockets & runtime PID/lock files
+*.sock
+*.pid
+*.tmp
+/run/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
