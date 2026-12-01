@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use Axiom Meridian / Horizon or its thermodynamic EgoGate, MonadTradition, and Bubblewrap/seccomp sandbox architecture in your research or software, please cite it as below."
-title: "Axiom Meridian / Horizon: A Thermodynamic Sovereign Cognitive Runtime with Bubblewrap and Seccomp BPF Isolation"
+title: "Axiom - Thermodynamically Bound AI Agent"
 version: 0.1.0
-date-released: 2026-11-30
+doi: 10.5281/zenodo.24712540
+date-released: 2026-12-01
 license: Apache-2.0
 type: software
 authors:
