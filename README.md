@@ -1,5 +1,5 @@
 # Axiom Meridian / Horizon (`v0.1.0`)
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24712540.svg)](https://doi.org/10.5281/zenodo.24712540)
 **Thermodynamic Sovereign Cognitive Runtime & Multi-Node Ensemble Architecture**
 
 Axiom is a zero-dependency, pure-Python standard library cognitive control plane designed for air-gapped execution inside **NixOS Bubblewrap (`bwrap`)** and **seccomp BPF** sandboxes. Rather than treating an LLM as an unconstrained stateless wrapper, Axiom governs cognitive execution through a coupled dynamical system combining RC network conductance, enthalpy-driven cortisol hysteresis, scale-space tradition impedance, and SHA-256 hash-chained episodic memory.
